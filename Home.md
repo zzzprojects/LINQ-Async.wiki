@@ -1,3 +1,5 @@
+**Async extension methods for LINQ (Language Integrated Query)**
+
 ## Menu
 
 [Getting Started][getting_started]
