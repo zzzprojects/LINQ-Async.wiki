@@ -22,8 +22,7 @@ public Task<IEnumerable<Customer>> MyAsyncTaskMethod(CancellationToken cancellat
 ```
 
 ### LinqAsyncManager
-Default value are assigned in the LinqAsyncManager and are used if no value are provided
-
+Default value to use can be modified in the LinqAsyncManager
 ``` csharp
 LinqAsyncManager.DefautlValue.OrderByPredicateCompletion = true; // default false;
 LinqAsyncManager.DefaultValue.StartPredicateConcurrently = false; // default false;
