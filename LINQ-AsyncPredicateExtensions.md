@@ -3,12 +3,9 @@ Async Predicate extension methods allow to perform operation using an async pred
 **Support:**
 - OrderByPredicateCompletion
 - StartPredicateConcurrently
-- Default value when none is specified
 
 ```chsarp
 // Using Z.Linq
-LinqAsyncManager.DefautValueOrderByPredicateCompletion = false;
-LinqAsyncManager.StartPredicateConcurrently = false;
 
 public Task<IEnumerable<Customer>> MyAsyncTaskMethod(CancellationToken cancellationToken)
 {
@@ -22,4 +19,12 @@ public Task<IEnumerable<Customer>> MyAsyncTaskMethod(CancellationToken cancellat
     
     return task;
 }
+```
+
+### LinqAsyncManager
+Default value are assigned in the LinqAsyncManager and are used if no value are provided
+
+``` csharp
+LinqAsyncManager.DefautlValue.OrderByPredicateCompletion = true; // default false;
+LinqAsyncManager.DefaultValue.StartPredicateConcurrently = false; // default false;
 ```
