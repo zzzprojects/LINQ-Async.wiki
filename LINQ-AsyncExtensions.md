@@ -3,14 +3,14 @@
 ```chsarp
 // Using Z.Linq
 
-public async Task<IEnumerable<Customer>> MyAsyncMethod(CancellationToken cancellationToken)
+public Task<IEnumerable<Customer>> MyAsyncMethod(CancellationToken cancellationToken)
 {
     List<Customer> customers = DB.GetCustomers();
-    var taskFilter = list.WhereAsync(c => c.IsActive, cancellationToken);
+    var task = list.WhereAsync(c => c.IsActive, cancellationToken);
 
-    ... code ...
+    // ... synchronous code ...
     
-    return await taskFilter;
+    return task;
 }
 ```
 
